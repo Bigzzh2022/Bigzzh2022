@@ -27,12 +27,6 @@
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bigzzh2022&layout=compact&theme=radical&hide_border=true&langs_count=8" alt="langs"/>
 </div>
 
-## 🎯 接下来
-
-- 给 zlh74gir-fw-gui 和 iptv 补 README、截图与 Release，让别人能直接下载使用
-- 给 GoPress 补关键路径测试与部署文档
-- 不比提交次数，比"每个仓库 clone 下来能不能跑通"
-
 ## 📫 找我聊聊
 
 <div align="center">
