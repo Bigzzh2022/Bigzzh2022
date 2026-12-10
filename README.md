@@ -20,32 +20,6 @@
   <img src="https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white" alt="markdown"/>
 </p>
 
-## 🛠️ 关于我
-
-- 机械背景，日常和结构、图纸、仿真打交道，工作之外把想法写成能跑的程序
-- 现阶段精力放在设备端：给电视盒子写固件解包 / 精简 / 重打包工具，也在做 Android 5.1.1 上的 IPTV 客户端
-- 服务端和前端也自己写：GoPress 是 Go + React 的全栈博客，前后台都自己搭
-- 正在补的短板是系统设计与测试，习惯是先把问题写清楚，再动手写代码
-- 这里不放"什么都会"的清单，只放能被 clone、能跑起来的东西
-
-## 📦 项目
-
-| 项目 | 做什么 | 技术栈 |
-| --- | --- | --- |
-| [zlh74gir-fw-gui](https://github.com/Bigzzh2022/zlh74gir-fw-gui) | 长虹 ZLH74GiR（海思 hi3751v551）LOAD 固件包的解包、精简、重打包与校验 | Python / Tkinter，纯标准库 |
-| [GoPress](https://github.com/Bigzzh2022/GoPress) | 含公开阅读站点与后台管理的全栈博客 | Go·Gin·GORM / React 19·TS / MySQL·Redis / Docker Compose |
-| [iptv](https://github.com/Bigzzh2022/iptv) | 适配 Android 5.1.1 的 IPTV 客户端 | Kotlin / Android |
-| [novel_dl](https://github.com/Bigzzh2022/novel_dl) | 多站点小说抓取，目录重建与 TXT 导出，支持断点续传 | Python |
-
-## 📊 技能自评（按在项目里的实际使用频率）
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/skills-dark.svg"/>
-    <img src="assets/skills-light.svg" alt="skills" width="800"/>
-  </picture>
-</div>
-
 ## 📈 GitHub 数据
 
 <div align="center">
