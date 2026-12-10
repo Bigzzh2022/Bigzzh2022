@@ -3,34 +3,41 @@
 <!-- ===== 顶部动态横幅（独立 SVG，齿轮 + 流光标题 + 标语轮播） ===== -->
 <img src="assets/hero.svg" alt="profile banner" width="860"/>
 
-<!-- ===== 访客数 ===== -->
 <img src="https://komarev.com/ghpvc/?username=Bigzzh2022&color=blueviolet&style=for-the-badge&label=VISITORS" alt="visitors"/>
 
 </div>
 
-<!-- ===== 技术栈 ===== -->
+<!-- ===== 技术栈（只列仓库里真实用到的） ===== -->
 <p align="center">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="html"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="css"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="js"/>
-  <img src="https://img.shields.io/badge/Vue3-4FC08D?style=for-the-badge&logo=vue.js&logoColor=white" alt="vue3"/>
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="c"/>
+  <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="go"/>
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="react"/>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="ts"/>
+  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="kotlin"/>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="python"/>
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="sql"/>
-  <img src="https://img.shields.io/badge/MATLAB-E16737?style=for-the-badge&logo=mathworks&logoColor=white" alt="matlab"/>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="mysql"/>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="docker"/>
+  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="c"/>
   <img src="https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white" alt="markdown"/>
-  <img src="https://img.shields.io/badge/AI%20Coding-10A37F?style=for-the-badge&logo=openai&logoColor=white" alt="ai"/>
 </p>
 
 ## 🛠️ 关于我
 
-- 🔧 机械领域从业者，白天跟结构、图纸、仿真打交道，晚上写代码把想法跑起来
-- 🚀 热爱 **Vibe Coding**：用 AI 结对编程，快速把「有点意思」变成「能跑起来」
-- 🧰 前端到后端、脚本到数值计算都能上手，喜欢做工具类、自动化类小项目
-- 📐 技能横跨机械与软件：MATLAB 做仿真分析，Python 做数据处理，Vue3 做可视化界面
-- 🎯 2026 目标：开源 3 个自己真正会用的项目，写清楚文档，别只躺在本地
+- 机械背景，日常和结构、图纸、仿真打交道，工作之外把想法写成能跑的程序
+- 现阶段精力放在设备端：给电视盒子写固件解包 / 精简 / 重打包工具，也在做 Android 5.1.1 上的 IPTV 客户端
+- 服务端和前端也自己写：GoPress 是 Go + React 的全栈博客，前后台都自己搭
+- 正在补的短板是系统设计与测试，习惯是先把问题写清楚，再动手写代码
+- 这里不放"什么都会"的清单，只放能被 clone、能跑起来的东西
 
-## 📊 技能雷达
+## 📦 项目
+
+| 项目 | 做什么 | 技术栈 |
+| --- | --- | --- |
+| [zlh74gir-fw-gui](https://github.com/Bigzzh2022/zlh74gir-fw-gui) | 长虹 ZLH74GiR（海思 hi3751v551）LOAD 固件包的解包、精简、重打包与校验 | Python / Tkinter，纯标准库 |
+| [GoPress](https://github.com/Bigzzh2022/GoPress) | 含公开阅读站点与后台管理的全栈博客 | Go·Gin·GORM / React 19·TS / MySQL·Redis / Docker Compose |
+| [iptv](https://github.com/Bigzzh2022/iptv) | 适配 Android 5.1.1 的 IPTV 客户端 | Kotlin / Android |
+| [novel_dl](https://github.com/Bigzzh2022/novel_dl) | 多站点小说抓取，目录重建与 TXT 导出，支持断点续传 | Python |
+
+## 📊 技能自评（按在项目里的实际使用频率）
 
 <div align="center">
   <picture>
@@ -39,20 +46,18 @@
   </picture>
 </div>
 
-## 📈 数据面板
+## 📈 GitHub 数据
 
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Bigzzh2022&show_icons=true&theme=radical&hide_border=true&count_private=true&title_color=ff2d95&icon_color=00d4ff" alt="stats"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Bigzzh2022&theme=radical&hide_border=true&stroke=00d4ff&ring=ff2d95" alt="streak"/>
-  <img src="https://github-profile-trophy.vercel.app/?username=Bigzzh2022&theme=radical&no-frame=true&column=7&margin-w=8" alt="trophy"/>
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bigzzh2022&layout=compact&theme=radical&hide_border=true&langs_count=8" alt="langs"/>
 </div>
 
-## 🐍 贡献蛇（每 6 小时自动更新）
+## 🎯 接下来
 
-<div align="center">
-  <img src="https://raw.githubusercontent.com/Bigzzh2022/Bigzzh2022/output/github-snake.svg" alt="snake"/>
-</div>
+- 给 zlh74gir-fw-gui 和 iptv 补 README、截图与 Release，让别人能直接下载使用
+- 给 GoPress 补关键路径测试与部署文档
+- 不比提交次数，比"每个仓库 clone 下来能不能跑通"
 
 ## 📫 找我聊聊
 
@@ -64,5 +69,5 @@
 </div>
 
 <div align="center">
-  <sub>⚙️ 机械出身 · 代码为乐 · AI 同行 &nbsp;|&nbsp; <img src="https://img.shields.io/badge/Powered%20by-Vibe%20Coding-7b2ff7?style=flat-square" alt="vibe"/></sub>
+  <sub>⚙️ 机械出身 · 代码为乐</sub>
 </div>
